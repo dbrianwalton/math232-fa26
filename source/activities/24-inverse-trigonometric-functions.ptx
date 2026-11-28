@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="activity-inverse-trigonometric-functions">
+  <title>Inverse Trigonometric Functions</title>
+
+  <objectives xml:id="obj-inverse-trigonometric-functions">
+    <ul>
+      <li><p>Explain why a trigonometric function must have its domain restricted before it can have an inverse, and identify a restriction on which sine, tangent, and secant are one-to-one and still cover their full ranges.</p></li>
+      <li><p>Use the unit circle to find the angle that an inverse trigonometric function assigns to a given value, or to decide that no such angle exists.</p></li>
+      <li><p>State the domain and range of <m>\sin^{-1}</m>, <m>\tan^{-1}</m>, and <m>\sec^{-1}</m>.</p></li>
+      <li><p>Evaluate compositions of trigonometric and inverse trigonometric functions by drawing the unit circle, and explain when the two functions cancel directly and when they do not.</p></li>
+    </ul>
+  </objectives>
+
+  <introduction>
+    <p>
+      An inverse function reverses the mapping of a function, so a function has an inverse only if
+      it is one-to-one. Trigonometric functions are defined on the unit circle, so they are periodic
+      and are therefore <em>not</em> one-to-one. In this activity we restrict each trigonometric
+      function to a smaller domain on which it is one-to-one, and then use the unit circle to
+      understand the inverse of that restricted function.
+    </p>
+  </introduction>
+
+  <exercise xml:id="ex-it-why-restrict" workspace="0in">
+    <title>Why Sine Needs a Restriction</title>
+    <introduction>
+      <p>
+        The sine function maps an angle of rotation on the unit circle to the <m>y</m>-coordinate of
+        the point on the circle where the terminal ray ends. An inverse function will need to map a
+        <m>y</m>-coordinate on the unit circle back to an angle of rotation that has that
+        <m>y</m>-coordinate.
+      </p>
+    </introduction>
+    <task xml:id="task-it-angles-with-half" workspace="1.5in">
+      <statement>
+        <p>
+          Draw a unit circle and mark every point whose <m>y</m>-coordinate is <m>\dfrac{1}{2}</m>.
+          Then list several different angles <m>\theta</m> with <m>\sin(\theta)=\dfrac{1}{2}</m>,
+          including at least one negative angle. Why does this prevent <m>\sin</m> from having an
+          inverse function as it stands?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-it-inverse-sine" workspace="0in">
+    <title>Defining the Inverse Sine</title>
+    <introduction>
+      <p>
+        We must choose one angle for each possible <m>y</m>-coordinate. The standard choice
+        restricts the sine function to the domain <m>-\dfrac{\pi}{2}\le\theta\le\dfrac{\pi}{2}</m>,
+        shown in bold below. On the unit circle this is the right half of the circle, including both
+        endpoints. On the graph, the bold portion is one-to-one and covers the full range
+        <m>[-1,1]</m>.
+      </p>
+      <sidebyside widths="38% 58%" valign="middle">
+        <image>
+          <shortdescription>
+            The unit circle drawn with a dotted curve and x and y axes. The right half of the
+            circle, from the bottom point at angle negative pi over 2 to the top point at angle pi
+            over 2, is drawn bold. Both endpoints are filled in and labeled.
+          </shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=1.5]
+              \draw[->] (-1.25,0) -- (1.35,0) node[right] {$x$};
+              \draw[->] (0,-1.25) -- (0,1.35) node[above] {$y$};
+              \draw[dotted] (0,0) circle (1);
+              \draw[very thick, blue] (0,-1) arc (-90:90:1);
+              \fill[blue] (0,1) circle[radius=2pt];
+              \fill[blue] (0,-1) circle[radius=2pt];
+              \node[blue, above right] at (0,1) {$\frac{\pi}{2}$};
+              \node[blue, below right] at (0,-1) {$-\frac{\pi}{2}$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+        <image>
+          <shortdescription>
+            The graph of y equals sine of theta for theta from negative 2 pi to 2 pi, drawn as a
+            dotted curve. The portion from negative pi over 2 to pi over 2 is drawn bold, with
+            filled endpoints at negative pi over 2, negative 1 and pi over 2, 1.
+          </shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.55cm,y=1.3cm]
+              \draw[->] (-6.8,0) -- (6.9,0) node[right] {$\theta$};
+              \draw[->] (0,-1.4) -- (0,1.5) node[above] {$y$};
+              \foreach \x/\lab in {-6.2832/{-2\pi}, -3.1416/{-\pi}, -1.5708/{-\frac{\pi}{2}}, 1.5708/{\frac{\pi}{2}}, 3.1416/{\pi}, 6.2832/{2\pi}} {
+                \draw (\x,0.05) -- (\x,-0.05);
+                \node[below] at (\x,-0.05) {$\lab$};
+              }
+              \draw (0.1,1) -- (-0.1,1) node[left] {$1$};
+              \draw (0.1,-1) -- (-0.1,-1) node[left] {$-1$};
+              \draw[dotted, thick, domain=-6.2832:6.2832, samples=100, smooth] plot (\x,{sin(\x r)});
+              \draw[very thick, blue, domain=-1.5708:1.5708, samples=40, smooth] plot (\x,{sin(\x r)});
+              \fill[blue] (-1.5708,-1) circle[radius=2pt];
+              \fill[blue] (1.5708,1) circle[radius=2pt];
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </sidebyside>
+      <p>
+        The <term>inverse sine</term> function, written <m>\sin^{-1}</m>, <m>\arcsin</m>, or
+        <m>\mathrm{asin}</m>, is the inverse of this restricted function. Given any value
+        <m>y</m> in <m>[-1,1]</m>, it finds the angle <m>\theta</m> with
+        <m>-\dfrac{\pi}{2}\le\theta\le\dfrac{\pi}{2}</m> whose <m>y</m>-coordinate on the unit circle
+        is <m>y</m>. Its domain is <m>[-1,1]</m> and its range is
+        <m>\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]</m>. The notation <m>\sin^{-1}(y)</m> does
+        <em>not</em> mean <m>\dfrac{1}{\sin(y)}</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-it-evaluate-asin" workspace="2in">
+      <statement>
+        <p>
+          For each of the following, draw a unit circle (use four circles side by side in a single
+          row) and illustrate the angle, if it exists. If no such angle exists, explain why.
+        </p>
+        <p>
+          <m>\sin^{-1}\!\left(\dfrac{1}{3}\right)</m>, <m>\arcsin\!\left(-\dfrac{2}{3}\right)</m>,
+          <m>\mathrm{asin}(-1)</m>, <m>\sin^{-1}(\pi)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-it-compositions" workspace="0in">
+    <title>Compositions with the Unit Circle</title>
+    <introduction>
+      <p>
+        To evaluate a composition, work from the inside out, and use the unit circle to keep track of
+        each step. A function and its inverse cancel directly only when the input lies in the
+        restricted domain. That is, <m>\sin^{-1}(\sin(\theta))=\theta</m> only when
+        <m>-\dfrac{\pi}{2}\le\theta\le\dfrac{\pi}{2}</m>, and <m>\sin(\sin^{-1}(y))=y</m> only when
+        <m>-1\le y\le 1</m>. Otherwise, we need additional reasoning. For each composition below,
+        draw a unit circle that illustrates each step, and then evaluate it.
+      </p>
+    </introduction>
+    <task xml:id="task-it-comp-asin-sin-third" workspace="1.5in">
+      <statement>
+        <p>
+          <m>\sin^{-1}\!\left(\sin\!\left(-\dfrac{\pi}{3}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-it-comp-asin-sin-two-thirds" workspace="1.5in">
+      <statement>
+        <p>
+          <m>\mathrm{asin}\!\left(\sin\!\left(\dfrac{2\pi}{3}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-it-comp-cos-asin" workspace="1.5in">
+      <statement>
+        <p>
+          <m>\cos\!\left(\arcsin\!\left(\dfrac{1}{3}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-it-comp-explain" workspace="1in">
+      <statement>
+        <p>
+          In which of these compositions did the two functions cancel directly? For the others,
+          what did you use from the unit circle to finish the evaluation?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-it-tangent-secant" workspace="0in">
+    <title>Inverse Tangent and Inverse Secant</title>
+    <introduction>
+      <p>
+        The tangent function maps an angle to the ratio <m>\dfrac{y}{x}</m>, which is the slope of
+        the terminal ray. Its range is <m>(-\infty,\infty)</m>, so the inverse tangent must map any
+        input to an angle whose terminal ray has that slope. We restrict tangent to the domain
+        <m>-\dfrac{\pi}{2}\lt\theta\lt\dfrac{\pi}{2}</m>, which excludes the angles where tangent is
+        undefined. The <term>inverse tangent</term> function, written <m>\tan^{-1}</m>,
+        <m>\arctan</m>, or <m>\mathrm{atan}</m>, has domain <m>(-\infty,\infty)</m> and range
+        <m>\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)</m>.
+      </p>
+      <p>
+        The secant function is the reciprocal of the cosine, which maps the angles
+        <m>0\le\theta\le\pi</m> to every <m>x</m>-coordinate in <m>[-1,1]</m> exactly once. So we
+        restrict secant to these angles, except that we must exclude <m>\dfrac{\pi}{2}</m>, where
+        the cosine is <m>0</m> and secant is undefined. The restricted secant has domain
+        <m>\left[0,\dfrac{\pi}{2}\right)\cup\left(\dfrac{\pi}{2},\pi\right]</m> and range
+        <m>(-\infty,-1]\cup[1,\infty)</m>. The <term>inverse secant</term> function, written
+        <m>\sec^{-1}</m>, <m>\operatorname{arcsec}</m>, or <m>\mathrm{asec}</m>, is the inverse of
+        this restricted function, so its domain is <m>(-\infty,-1]\cup[1,\infty)</m> and its range is
+        <m>\left[0,\dfrac{\pi}{2}\right)\cup\left(\dfrac{\pi}{2},\pi\right]</m>.
+      </p>
+      <sidebyside widths="48% 48%" valign="middle">
+        <image>
+          <shortdescription>
+            The graph of y equals tangent of theta for theta from negative 2 pi to 2 pi, drawn as
+            dotted branches with dashed vertical asymptotes at odd multiples of pi over 2. The
+            branch between negative pi over 2 and pi over 2 is drawn bold, with arrowheads showing
+            that it continues toward the asymptotes.
+          </shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.5cm,y=0.45cm]
+              \draw[->] (-6.8,0) -- (6.9,0) node[right] {$\theta$};
+              \draw[->] (0,-4.4) -- (0,4.6) node[above] {$y$};
+              \foreach \x in {-4.7124,-1.5708,1.5708,4.7124} {
+                \draw[dashed, gray] (\x,-4.2) -- (\x,4.2);
+              }
+              \foreach \x/\lab in {-3.1416/{-\pi}, -1.5708/{-\frac{\pi}{2}}, 1.5708/{\frac{\pi}{2}}, 3.1416/{\pi}} {
+                \draw (\x,0.15) -- (\x,-0.15);
+                \node[below] at (\x,-0.15) {$\lab$};
+              }
+              \draw[dotted, thick, domain=-6.2832:-4.9724, samples=20] plot (\x,{tan(\x r)});
+              \draw[dotted, thick, domain=-4.4524:-1.8308, samples=40] plot (\x,{tan(\x r)});
+              \draw[dotted, thick, domain=1.8308:4.4524, samples=40] plot (\x,{tan(\x r)});
+              \draw[dotted, thick, domain=4.9724:6.2832, samples=20] plot (\x,{tan(\x r)});
+              \draw[very thick, blue, &lt;->, domain=-1.3108:1.3108, samples=40] plot (\x,{tan(\x r)});
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+        <image>
+          <shortdescription>
+            The graph of y equals secant of theta for theta from negative 2 pi to 2 pi, drawn as
+            dotted branches with dashed vertical asymptotes at odd multiples of pi over 2. Two
+            pieces are drawn bold: the part from 0 up toward the asymptote at pi over 2, with a
+            filled endpoint at 0, 1, and the part from the asymptote at pi over 2 down to pi, with a
+            filled endpoint at pi, negative 1.
+          </shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.5cm,y=0.45cm]
+              \draw[->] (-6.8,0) -- (6.9,0) node[right] {$\theta$};
+              \draw[->] (0,-4.4) -- (0,4.6) node[above] {$y$};
+              \foreach \x in {-4.7124,-1.5708,1.5708,4.7124} {
+                \draw[dashed, gray] (\x,-4.2) -- (\x,4.2);
+              }
+              \foreach \x/\lab in {-3.1416/{-\pi}, -1.5708/{-\frac{\pi}{2}}, 1.5708/{\frac{\pi}{2}}, 3.1416/{\pi}} {
+                \draw (\x,0.15) -- (\x,-0.15);
+                \node[below] at (\x,-0.15) {$\lab$};
+              }
+              \draw[dotted, thick, domain=-6.2832:-4.9724, samples=20] plot (\x,{1/cos(\x r)});
+              \draw[dotted, thick, domain=-4.4524:-1.8308, samples=40] plot (\x,{1/cos(\x r)});
+              \draw[dotted, thick, domain=-1.3108:1.3108, samples=40] plot (\x,{1/cos(\x r)});
+              \draw[dotted, thick, domain=1.8308:4.4524, samples=40] plot (\x,{1/cos(\x r)});
+              \draw[dotted, thick, domain=4.9724:6.2832, samples=20] plot (\x,{1/cos(\x r)});
+              \draw[very thick, blue, ->, domain=0:1.3108, samples=40] plot (\x,{1/cos(\x r)});
+              \draw[very thick, blue, &lt;-, domain=1.8308:3.1416, samples=40] plot (\x,{1/cos(\x r)});
+              \fill[blue] (0,1) circle[radius=2pt];
+              \fill[blue] (3.1416,-1) circle[radius=2pt];
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </sidebyside>
+    </introduction>
+    <task xml:id="task-it-evaluate-atan-asec" workspace="2in">
+      <statement>
+        <p>
+          For each of the following, draw a unit circle (four circles side by side in a single row)
+          and illustrate the angle, if it exists. If no such angle exists, explain why.
+        </p>
+        <p>
+          <m>\arctan(-1)</m>, <m>\mathrm{atan}(3)</m>, <m>\sec^{-1}(2)</m>,
+          <m>\operatorname{arcsec}\!\left(\dfrac{1}{2}\right)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <assemblage xml:id="assemblage-it-summary">
+    <title>Summary</title>
+    <p>
+      Each inverse trigonometric function is the inverse of a trigonometric function restricted to a
+      domain on which it is one-to-one. The domain of the inverse is the range of the restricted
+      function, and the range of the inverse is the restricted domain.
+    </p>
+    <tabular halign="center" top="medium" bottom="medium">
+      <row header="yes" bottom="medium">
+        <cell>Inverse</cell>
+        <cell>Domain</cell>
+        <cell>Range</cell>
+      </row>
+      <row>
+        <cell><m>\sin^{-1}</m></cell>
+        <cell><m>[-1,1]</m></cell>
+        <cell><m>\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]</m></cell>
+      </row>
+      <row>
+        <cell><m>\tan^{-1}</m></cell>
+        <cell><m>(-\infty,\infty)</m></cell>
+        <cell><m>\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)</m></cell>
+      </row>
+      <row>
+        <cell><m>\sec^{-1}</m></cell>
+        <cell><m>(-\infty,-1]\cup[1,\infty)</m></cell>
+        <cell><m>\left[0,\dfrac{\pi}{2}\right)\cup\left(\dfrac{\pi}{2},\pi\right]</m></cell>
+      </row>
+    </tabular>
+  </assemblage>
+</worksheet>
