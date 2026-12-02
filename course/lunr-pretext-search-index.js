@@ -2395,6 +2395,87 @@ var ptx_lunr_docs = [
   "body": " Inverse Tangent and Inverse Secant   The tangent function maps an angle to the ratio , which is the slope of the terminal ray. Its range is , so the inverse tangent must map any input to an angle whose terminal ray has that slope. We restrict tangent to the domain , which excludes the angles where tangent is undefined. The inverse tangent function, written , , or , has domain and range .  The secant function is the reciprocal of the cosine, which maps the angles to every -coordinate in exactly once. So we restrict secant to these angles, except that we must exclude , where the cosine is and secant is undefined. The restricted secant has domain and range . The inverse secant function, written , , or , is the inverse of this restricted function, so its domain is and its range is .    The graph of y equals tangent of theta for theta from negative 2 pi to 2 pi, drawn as dotted branches with dashed vertical asymptotes at odd multiples of pi over 2. The branch between negative pi over 2 and pi over 2 is drawn bold, with arrowheads showing that it continues toward the asymptotes.     The graph of y equals secant of theta for theta from negative 2 pi to 2 pi, drawn as dotted branches with dashed vertical asymptotes at odd multiples of pi over 2. Two pieces are drawn bold: the part from 0 up toward the asymptote at pi over 2, with a filled endpoint at 0, 1, and the part from the asymptote at pi over 2 down to pi, with a filled endpoint at pi, negative 1.        For each of the following, draw a unit circle (four circles side by side in a single row) and illustrate the angle, if it exists. If no such angle exists, explain why.   , , ,     "
 },
 {
+  "id": "activity-derivatives-inverse-trigonometric-functions",
+  "level": "1",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Derivatives of Inverse Trigonometric Functions",
+  "body": " Derivatives of Inverse Trigonometric Functions    Use implicit differentiation and the chain rule to write the derivative of an inverse function as , and then rewrite the result in terms of .  Use the Pythagorean identities and the restricted range of an inverse trigonometric function to simplify , , and the product for .  State the derivatives of , , and , and the three indefinite integrals that correspond to them.  Differentiate functions that combine an inverse trigonometric function with other functions by using the chain rule.  Evaluate indefinite integrals of constant multiples of and .  Compare the integrals and , and explain why one is an inverse tangent and the other is a logarithm.     In the previous activity we restricted the sine, tangent, and secant functions so that each has an inverse. Now we find the derivatives of those inverse functions. We do not need any new limits. Instead, we use the derivative we already know for the original function, together with implicit differentiation and the chain rule.    A Strategy for Derivatives of Inverse Functions  Suppose has a known derivative , and let be its inverse function.    Define . This is equivalent to the inverse equation .  Differentiate both sides of with respect to . Since is a function of , the chain rule gives  Solve for the derivative:  Rewrite in terms of directly, using and any identities that apply.      The Derivative of Inverse Sine   Let . This is equivalent to , where .     Apply the strategy with to find in terms of .      Rewrite in terms of . Use the Pythagorean identity, and use the restricted range of to decide the sign of . Then state .      The Derivative of Inverse Tangent   Let . This is equivalent to , where .     Apply the strategy with to find in terms of .      Rewrite in terms of using a Pythagorean identity, and then state .      The Derivative of Inverse Secant   Let . This is equivalent to , where is in .     Apply the strategy with to find in terms of .      Use the Pythagorean identity to write in terms of , with a sign. Then, for each of the two pieces of the range of , decide the sign of and the sign of . What does this tell you about the sign of the product ?      Rewrite in terms of , and state . Where does the absolute value come from?      Derivatives of the Inverse Trigonometric Functions  At every where the derivative is defined,     Every Derivative Rule Is an Antiderivative Rule  Each derivative rule that we learn is also an antiderivative rule, read in the other direction. The three rules above give three new indefinite integrals, valid on any interval where the integrand is defined: Recognizing these three integrands, which look nothing like trigonometric functions, is one of the main reasons to know these derivatives.    Practice with the Chain Rule   Use the rules in , along with the chain rule, product rule, and quotient rule as needed, to find each derivative. Simplify your answers.                         Practice with Inverse Trigonometric Integrals   Use the indefinite integrals in to evaluate each integral. A constant factor can be moved outside of an integral, just as it can be moved outside of a derivative.                    Choose one of your answers above and check it by differentiating. What should you get?      Two Look-Alike Integrals   Let be a nonzero constant. The integrals look almost the same. Only one extra factor of in the numerator separates them.     Find .      Use the chain rule to find .      Use your answer to the previous task to find . You may guess an antiderivative and then adjust the constant factor so that its derivative matches the integrand. Why is it unnecessary to write absolute value bars in the logarithm?      Split the numerator to evaluate .      Compare and contrast the two integrals of the form and . What do the denominators have in common? How does the numerator of each relate to the derivative of , and how does that decide whether the antiderivative is an inverse tangent or a logarithm?     "
+},
+{
+  "id": "obj-derivatives-inverse-trigonometric-functions",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#obj-derivatives-inverse-trigonometric-functions",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "  Use implicit differentiation and the chain rule to write the derivative of an inverse function as , and then rewrite the result in terms of .  Use the Pythagorean identities and the restricted range of an inverse trigonometric function to simplify , , and the product for .  State the derivatives of , , and , and the three indefinite integrals that correspond to them.  Differentiate functions that combine an inverse trigonometric function with other functions by using the chain rule.  Evaluate indefinite integrals of constant multiples of and .  Compare the integrals and , and explain why one is an inverse tangent and the other is a logarithm.   "
+},
+{
+  "id": "ex-idt-arcsine",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-arcsine",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "The Derivative of Inverse Sine.",
+  "body": " The Derivative of Inverse Sine   Let . This is equivalent to , where .     Apply the strategy with to find in terms of .      Rewrite in terms of . Use the Pythagorean identity, and use the restricted range of to decide the sign of . Then state .    "
+},
+{
+  "id": "ex-idt-arctangent",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-arctangent",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "The Derivative of Inverse Tangent.",
+  "body": " The Derivative of Inverse Tangent   Let . This is equivalent to , where .     Apply the strategy with to find in terms of .      Rewrite in terms of using a Pythagorean identity, and then state .    "
+},
+{
+  "id": "ex-idt-arcsecant",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-arcsecant",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "The Derivative of Inverse Secant.",
+  "body": " The Derivative of Inverse Secant   Let . This is equivalent to , where is in .     Apply the strategy with to find in terms of .      Use the Pythagorean identity to write in terms of , with a sign. Then, for each of the two pieces of the range of , decide the sign of and the sign of . What does this tell you about the sign of the product ?      Rewrite in terms of , and state . Where does the absolute value come from?    "
+},
+{
+  "id": "rem-idt-antiderivative-rules",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#rem-idt-antiderivative-rules",
+  "type": "Remark",
+  "number": "100",
+  "title": "Every Derivative Rule Is an Antiderivative Rule.",
+  "body": " Every Derivative Rule Is an Antiderivative Rule  Each derivative rule that we learn is also an antiderivative rule, read in the other direction. The three rules above give three new indefinite integrals, valid on any interval where the integrand is defined: Recognizing these three integrands, which look nothing like trigonometric functions, is one of the main reasons to know these derivatives.  "
+},
+{
+  "id": "ex-idt-practice-chain",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-practice-chain",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "Practice with the Chain Rule.",
+  "body": " Practice with the Chain Rule   Use the rules in , along with the chain rule, product rule, and quotient rule as needed, to find each derivative. Simplify your answers.                       "
+},
+{
+  "id": "ex-idt-practice-integrals",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-practice-integrals",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "Practice with Inverse Trigonometric Integrals.",
+  "body": " Practice with Inverse Trigonometric Integrals   Use the indefinite integrals in to evaluate each integral. A constant factor can be moved outside of an integral, just as it can be moved outside of a derivative.                    Choose one of your answers above and check it by differentiating. What should you get?    "
+},
+{
+  "id": "ex-idt-look-alike",
+  "level": "2",
+  "url": "activity-derivatives-inverse-trigonometric-functions.html#ex-idt-look-alike",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "Two Look-Alike Integrals.",
+  "body": " Two Look-Alike Integrals   Let be a nonzero constant. The integrals look almost the same. Only one extra factor of in the numerator separates them.     Find .      Use the chain rule to find .      Use your answer to the previous task to find . You may guess an antiderivative and then adjust the constant factor so that its derivative matches the integrand. Why is it unnecessary to write absolute value bars in the logarithm?      Split the numerator to evaluate .      Compare and contrast the two integrals of the form and . What do the denominators have in common? How does the numerator of each relate to the derivative of , and how does that decide whether the antiderivative is an inverse tangent or a logarithm?    "
+},
+{
   "id": "homework",
   "level": "1",
   "url": "homework.html",
