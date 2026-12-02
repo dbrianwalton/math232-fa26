@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="activity-derivatives-inverse-trigonometric-functions">
+  <title>Derivatives of Inverse Trigonometric Functions</title>
+
+  <objectives xml:id="obj-derivatives-inverse-trigonometric-functions">
+    <ul>
+      <li><p>Use implicit differentiation and the chain rule to write the derivative of an inverse function as <m>y'=\dfrac{1}{f'(y)}</m>, and then rewrite the result in terms of <m>x</m>.</p></li>
+      <li><p>Use the Pythagorean identities and the restricted range of an inverse trigonometric function to simplify <m>\cos(\arcsin(x))</m>, <m>\sec^2(\arctan(x))</m>, and the product <m>\sec(y)\tan(y)</m> for <m>y=\operatorname{arcsec}(x)</m>.</p></li>
+      <li><p>State the derivatives of <m>\arcsin(x)</m>, <m>\arctan(x)</m>, and <m>\operatorname{arcsec}(x)</m>, and the three indefinite integrals that correspond to them.</p></li>
+      <li><p>Differentiate functions that combine an inverse trigonometric function with other functions by using the chain rule.</p></li>
+      <li><p>Evaluate indefinite integrals of constant multiples of <m>\dfrac{1}{1+x^2}</m> and <m>\dfrac{1}{\sqrt{1-x^2}}</m>.</p></li>
+      <li><p>Compare the integrals <m>\displaystyle\int\frac{A}{x^2+1}\,dx</m> and <m>\displaystyle\int\frac{Ax}{x^2+1}\,dx</m>, and explain why one is an inverse tangent and the other is a logarithm.</p></li>
+    </ul>
+  </objectives>
+
+  <introduction>
+    <p>
+      In the previous activity we restricted the sine, tangent, and secant functions so that each
+      has an inverse. Now we find the derivatives of those inverse functions. We do not need any new
+      limits. Instead, we use the derivative we already know for the original function, together
+      with implicit differentiation and the chain rule.
+    </p>
+  </introduction>
+
+  <assemblage xml:id="assemblage-idt-inverse-strategy">
+    <title>A Strategy for Derivatives of Inverse Functions</title>
+    <p>
+      Suppose <m>f(x)</m> has a known derivative <m>f'(x)</m>, and let <m>f^{-1}(x)</m> be its
+      inverse function.
+    </p>
+    <p>
+      <ol>
+        <li><p>Define <m>y=f^{-1}(x)</m>. This is equivalent to the inverse equation <m>f(y)=x</m>.</p></li>
+        <li><p>Differentiate both sides of <m>f(y)=x</m> with respect to <m>x</m>. Since <m>y</m> is a function of <m>x</m>, the chain rule gives
+        <md>f'(y)\cdot y'=1\text{.}</md></p></li>
+        <li><p>Solve for the derivative:
+        <md>y'=\frac{1}{f'(y)}\text{.}</md></p></li>
+        <li><p>Rewrite <m>f'(y)</m> in terms of <m>x</m> directly, using <m>x=f(y)</m> and any identities that apply.</p></li>
+      </ol>
+    </p>
+  </assemblage>
+
+  <exercise xml:id="ex-idt-arcsine" workspace="0in">
+    <title>The Derivative of Inverse Sine</title>
+    <introduction>
+      <p>
+        Let <m>y=\arcsin(x)</m>. This is equivalent to <m>\sin(y)=x</m>, where
+        <m>-\dfrac{\pi}{2}\le y\le\dfrac{\pi}{2}</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-arcsine-setup" workspace="1.25in">
+      <statement>
+        <p>
+          Apply the strategy with <m>f(y)=\sin(y)</m> to find <m>y'</m> in terms of <m>y</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-arcsine-simplify" workspace="1.75in">
+      <statement>
+        <p>
+          Rewrite <m>f'(y)</m> in terms of <m>x</m>. Use the Pythagorean identity, and use the
+          restricted range of <m>y</m> to decide the sign of <m>\cos(y)</m>. Then state
+          <m>\dfrac{d}{dx}\arcsin(x)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-idt-arctangent" workspace="0in">
+    <title>The Derivative of Inverse Tangent</title>
+    <introduction>
+      <p>
+        Let <m>y=\arctan(x)</m>. This is equivalent to <m>\tan(y)=x</m>, where
+        <m>-\dfrac{\pi}{2}\lt y\lt\dfrac{\pi}{2}</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-arctangent-setup" workspace="1.25in">
+      <statement>
+        <p>
+          Apply the strategy with <m>f(y)=\tan(y)</m> to find <m>y'</m> in terms of <m>y</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-arctangent-simplify" workspace="1.5in">
+      <statement>
+        <p>
+          Rewrite <m>f'(y)</m> in terms of <m>x</m> using a Pythagorean identity, and then state
+          <m>\dfrac{d}{dx}\arctan(x)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-idt-arcsecant" workspace="0in">
+    <title>The Derivative of Inverse Secant</title>
+    <introduction>
+      <p>
+        Let <m>y=\operatorname{arcsec}(x)</m>. This is equivalent to <m>\sec(y)=x</m>, where
+        <m>y</m> is in <m>\left[0,\dfrac{\pi}{2}\right)\cup\left(\dfrac{\pi}{2},\pi\right]</m>.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-arcsecant-setup" workspace="1.25in">
+      <statement>
+        <p>
+          Apply the strategy with <m>f(y)=\sec(y)</m> to find <m>y'</m> in terms of <m>y</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-arcsecant-signs" workspace="1.5in">
+      <statement>
+        <p>
+          Use the Pythagorean identity to write <m>\tan(y)</m> in terms of <m>\sec(y)</m>, with a
+          <m>\pm</m> sign. Then, for each of the two pieces of the range of <m>y</m>, decide the sign
+          of <m>\sec(y)</m> and the sign of <m>\tan(y)</m>. What does this tell you about the sign
+          of the product <m>\sec(y)\tan(y)</m>?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-arcsecant-simplify" workspace="1.5in">
+      <statement>
+        <p>
+          Rewrite <m>\sec(y)\tan(y)</m> in terms of <m>x</m>, and state
+          <m>\dfrac{d}{dx}\operatorname{arcsec}(x)</m>. Where does the absolute value come from?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <assemblage xml:id="assemblage-idt-derivative-rules">
+    <title>Derivatives of the Inverse Trigonometric Functions</title>
+    <p>
+      At every <m>x</m> where the derivative is defined,
+      <md>
+        <mrow> \frac{d}{dx}\arcsin(x) \amp = \frac{1}{\sqrt{1-x^2}} \amp \text{for } \lvert x\rvert\lt 1 </mrow>
+        <mrow> \frac{d}{dx}\arctan(x) \amp = \frac{1}{1+x^2} \amp \text{for all } x </mrow>
+        <mrow> \frac{d}{dx}\operatorname{arcsec}(x) \amp = \frac{1}{\lvert x\rvert\sqrt{x^2-1}} \amp \text{for } \lvert x\rvert\gt 1\text{.} </mrow>
+      </md>
+    </p>
+  </assemblage>
+
+  <remark xml:id="rem-idt-antiderivative-rules">
+    <title>Every Derivative Rule Is an Antiderivative Rule</title>
+    <p>
+      Each derivative rule that we learn is also an antiderivative rule, read in the other
+      direction. The three rules above give three new indefinite integrals, valid on any interval
+      where the integrand is defined:
+      <md>
+        <mrow> \int\frac{1}{\sqrt{1-x^2}}\,dx \amp = \arcsin(x)+C </mrow>
+        <mrow> \int\frac{1}{1+x^2}\,dx \amp = \arctan(x)+C </mrow>
+        <mrow> \int\frac{1}{\lvert x\rvert\sqrt{x^2-1}}\,dx \amp = \operatorname{arcsec}(x)+C\text{.} </mrow>
+      </md>
+      Recognizing these three integrands, which look nothing like trigonometric functions, is one of
+      the main reasons to know these derivatives.
+    </p>
+  </remark>
+
+  <exercise xml:id="ex-idt-practice-chain" workspace="0in">
+    <title>Practice with the Chain Rule</title>
+    <introduction>
+      <p>
+        Use the rules in <xref ref="assemblage-idt-derivative-rules" text="title"/>, along with the
+        chain rule, product rule, and quotient rule as needed, to find each derivative. Simplify
+        your answers.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-practice-arcsin-3x" workspace="0.75in">
+      <statement>
+        <p><m>\dfrac{d}{dx}\bigl[\arcsin(3x)\bigr]</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-practice-arctan-x2" workspace="0.75in">
+      <statement>
+        <p><m>\dfrac{d}{dx}\bigl[\arctan(x^2)\bigr]</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-practice-arcsec-2x" workspace="1in">
+      <statement>
+        <p><m>\dfrac{d}{dx}\bigl[\operatorname{arcsec}(2x)\bigr]</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-practice-arctan-exp" workspace="0.75in">
+      <statement>
+        <p><m>\dfrac{d}{dx}\bigl[\arctan(e^x)\bigr]</m></p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-idt-practice-integrals" workspace="0in">
+    <title>Practice with Inverse Trigonometric Integrals</title>
+    <introduction>
+      <p>
+        Use the indefinite integrals in <xref ref="rem-idt-antiderivative-rules" text="title"/>
+        to evaluate each integral. A constant factor can be moved outside of an integral, just as it
+        can be moved outside of a derivative.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-int-arctan-five" workspace="0.75in">
+      <statement>
+        <p><m>\displaystyle\int\frac{5}{1+x^2}\,dx</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-int-arcsin-four" workspace="0.75in">
+      <statement>
+        <p><m>\displaystyle\int\frac{4}{\sqrt{1-x^2}}\,dx</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-int-sum" workspace="1in">
+      <statement>
+        <p><m>\displaystyle\int\left(\frac{6}{1+x^2}-\frac{2}{\sqrt{1-x^2}}+x^2\right)dx</m></p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-int-check" workspace="1in">
+      <statement>
+        <p>
+          Choose one of your answers above and check it by differentiating. What should you get?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-idt-look-alike" workspace="0in">
+    <title>Two Look-Alike Integrals</title>
+    <introduction>
+      <p>
+        Let <m>A</m> be a nonzero constant. The integrals
+        <md>\int\frac{A}{x^2+1}\,dx \qquad\text{and}\qquad \int\frac{Ax}{x^2+1}\,dx</md>
+        look almost the same. Only one extra factor of <m>x</m> in the numerator separates them.
+      </p>
+    </introduction>
+    <task xml:id="task-idt-look-alike-arctan" workspace="1in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int\frac{A}{x^2+1}\,dx</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-look-alike-derivative" workspace="1in">
+      <statement>
+        <p>
+          Use the chain rule to find <m>\dfrac{d}{dx}\Bigl[\ln\bigl(x^2+1\bigr)\Bigr]</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-look-alike-log" workspace="1.25in">
+      <statement>
+        <p>
+          Use your answer to the previous task to find
+          <m>\displaystyle\int\frac{Ax}{x^2+1}\,dx</m>. You may guess an antiderivative and then
+          adjust the constant factor so that its derivative matches the integrand. Why is it
+          unnecessary to write absolute value bars in the logarithm?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-look-alike-split" workspace="1.25in">
+      <statement>
+        <p>
+          Split the numerator to evaluate
+          <m>\displaystyle\int\frac{3+2x}{x^2+1}\,dx</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-idt-look-alike-compare" workspace="1.5in">
+      <statement>
+        <p>
+          Compare and contrast the two integrals of the form
+          <m>\dfrac{A}{x^2+1}</m> and <m>\dfrac{Ax}{x^2+1}</m>. What do the denominators have in
+          common? How does the numerator of each relate to the derivative of
+          <m>x^2+1</m>, and how does that decide whether the antiderivative is an inverse tangent or
+          a logarithm?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

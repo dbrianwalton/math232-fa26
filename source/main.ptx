@@ -83,6 +83,7 @@
       <xi:include href="./activities/22-derivatives-of-trigonometric-functions.ptx"/>
       <xi:include href="./activities/23-graphs-of-trigonometric-functions.ptx"/>
       <xi:include href="./activities/24-inverse-trigonometric-functions.ptx"/>
+      <xi:include href="./activities/25-derivatives-of-inverse-trigonometric-functions.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
