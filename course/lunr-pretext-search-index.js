@@ -2476,6 +2476,60 @@ var ptx_lunr_docs = [
   "body": " Two Look-Alike Integrals   Let be a nonzero constant. The integrals look almost the same. Only one extra factor of in the numerator separates them.     Find .      Use the chain rule to find .      Use your answer to the previous task to find . You may guess an antiderivative and then adjust the constant factor so that its derivative matches the integrand. Why is it unnecessary to write absolute value bars in the logarithm?      Split the numerator to evaluate .      Compare and contrast the two integrals of the form and . What do the denominators have in common? How does the numerator of each relate to the derivative of , and how does that decide whether the antiderivative is an inverse tangent or a logarithm?    "
 },
 {
+  "id": "activity-u-substitution",
+  "level": "1",
+  "url": "activity-u-substitution.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "The Method of Substitution",
+  "body": " The Method of Substitution    Identify an integrand as a composition accompanied by a chain rule factor , possibly with the wrong constant multiple.  Carry out the method of substitution, using to rewrite an integral entirely in terms of and .  Explain how substitution automatically corrects a constant multiple, and how it relates to recognizing the forms and .  Decide whether a substitution is successful by checking whether any remains in the new integral.     We have already found antiderivatives of the form and . To do so, we had to see the integrand as having the form or . Sometimes this required recognizing an appropriate constant multiple to make it work.  The method of substitution is a book-keeping approach to recognizing these forms algebraically. It works when the integrand consists of a composition , for some formula , times a chain rule factor . The method automatically corrects for a wrong constant multiple.    The Method of Substitution    Identify the expression that is the inside function of a composition.  Compute , the chain rule factor that needs to be present.  Write the equation , using the formula for that you just found, and solve for the differential: .  Make the substitution. Replace every appearance of the formula represented by with the symbol , and replace with , again using the formula for . Then simplify.  If the new integral involves only  and , with no remaining, find the antiderivative treating as the variable.  Replace the symbol with the original formula that it represents.      Connecting to Forms We Already Know   Use the steps in with the given choice of . Write out each step.     Find using .      Find using .      Previously, you would have multiplied and divided by a constant so that appeared in the integrand. Where did that same constant show up in your two substitutions? Which step of the method took care of it for you?      New Compositions   The outside function does not have to be an exponential or a reciprocal.     Find . Check your answer by differentiating.      Find . What happens to the factor of when you make the substitution?      Find using . Which familiar trigonometric function have you just integrated?      Revisiting Two Look-Alike Integrals   We have seen these two integrals before: Now look at them through the method of substitution.     Try the substitution on .      Try the same substitution on . What is different about the new integral? A classmate suggests moving the leftover factor outside of the integral and continuing. Explain why that is not allowed.      Why is substitution appropriate for one of these integrals but not the other? How could you have predicted this by comparing each numerator with ? How do we find the integral where substitution did not work?     "
+},
+{
+  "id": "obj-u-substitution",
+  "level": "2",
+  "url": "activity-u-substitution.html#obj-u-substitution",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "  Identify an integrand as a composition accompanied by a chain rule factor , possibly with the wrong constant multiple.  Carry out the method of substitution, using to rewrite an integral entirely in terms of and .  Explain how substitution automatically corrects a constant multiple, and how it relates to recognizing the forms and .  Decide whether a substitution is successful by checking whether any remains in the new integral.   "
+},
+{
+  "id": "activity-u-substitution-3-2",
+  "level": "2",
+  "url": "activity-u-substitution.html#activity-u-substitution-3-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "method of substitution "
+},
+{
+  "id": "ex-usub-earlier-forms",
+  "level": "2",
+  "url": "activity-u-substitution.html#ex-usub-earlier-forms",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "Connecting to Forms We Already Know.",
+  "body": " Connecting to Forms We Already Know   Use the steps in with the given choice of . Write out each step.     Find using .      Find using .      Previously, you would have multiplied and divided by a constant so that appeared in the integrand. Where did that same constant show up in your two substitutions? Which step of the method took care of it for you?    "
+},
+{
+  "id": "ex-usub-new-examples",
+  "level": "2",
+  "url": "activity-u-substitution.html#ex-usub-new-examples",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "New Compositions.",
+  "body": " New Compositions   The outside function does not have to be an exponential or a reciprocal.     Find . Check your answer by differentiating.      Find . What happens to the factor of when you make the substitution?      Find using . Which familiar trigonometric function have you just integrated?    "
+},
+{
+  "id": "ex-usub-look-alike",
+  "level": "2",
+  "url": "activity-u-substitution.html#ex-usub-look-alike",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "Revisiting Two Look-Alike Integrals.",
+  "body": " Revisiting Two Look-Alike Integrals   We have seen these two integrals before: Now look at them through the method of substitution.     Try the substitution on .      Try the same substitution on . What is different about the new integral? A classmate suggests moving the leftover factor outside of the integral and continuing. Explain why that is not allowed.      Why is substitution appropriate for one of these integrals but not the other? How could you have predicted this by comparing each numerator with ? How do we find the integral where substitution did not work?    "
+},
+{
   "id": "homework",
   "level": "1",
   "url": "homework.html",
