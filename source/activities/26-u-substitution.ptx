@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="activity-u-substitution">
+  <title>The Method of Substitution</title>
+
+  <objectives xml:id="obj-u-substitution">
+    <ul>
+      <li><p>Identify an integrand as a composition <m>f(u)</m> accompanied by a chain rule factor <m>u'</m>, possibly with the wrong constant multiple.</p></li>
+      <li><p>Carry out the method of substitution, using <m>dx=\dfrac{du}{u'}</m> to rewrite an integral entirely in terms of <m>u</m> and <m>du</m>.</p></li>
+      <li><p>Explain how substitution automatically corrects a constant multiple, and how it relates to recognizing the forms <m>u'e^u</m> and <m>\dfrac{u'}{u}</m>.</p></li>
+      <li><p>Decide whether a substitution is successful by checking whether any <m>x</m> remains in the new integral.</p></li>
+    </ul>
+  </objectives>
+
+  <introduction>
+    <p>
+      We have already found antiderivatives of the form <m>e^u+C</m> and <m>\ln(|u|)+C</m>. To do
+      so, we had to see the integrand as having the form <m>u'e^u</m> or <m>\dfrac{u'}{u}</m>.
+      Sometimes this required recognizing an appropriate constant multiple to make it work.
+    </p>
+    <p>
+      The <term>method of substitution</term> is a book-keeping approach to recognizing these forms
+      algebraically. It works when the integrand consists of a composition <m>f(u)</m>, for some
+      formula <m>u</m>, times a chain rule factor <m>u'</m>. The method automatically corrects for
+      a wrong constant multiple.
+    </p>
+  </introduction>
+
+  <assemblage xml:id="assemblage-usub-method">
+    <title>The Method of Substitution</title>
+    <p>
+      <ol>
+        <li><p>Identify the expression <m>u</m> that is the inside function of a composition.</p></li>
+        <li><p>Compute <m>u'</m>, the chain rule factor that needs to be present.</p></li>
+        <li><p>Write the equation <m>\dfrac{du}{dx}=u'</m>, using the formula for <m>u'</m> that you just found, and solve for the differential: <m>dx=\dfrac{du}{u'}</m>.</p></li>
+        <li><p>Make the substitution. Replace every appearance of the formula represented by <m>u</m> with the symbol <m>u</m>, and replace <m>dx</m> with <m>\dfrac{du}{u'}</m>, again using the formula for <m>u'</m>. Then simplify.</p></li>
+        <li><p><em>If</em> the new integral involves <em>only</em> <m>u</m> and <m>du</m>, with no <m>x</m> remaining, find the antiderivative treating <m>u</m> as the variable.</p></li>
+        <li><p>Replace the symbol <m>u</m> with the original formula that it represents.</p></li>
+      </ol>
+    </p>
+  </assemblage>
+
+  <exercise xml:id="ex-usub-earlier-forms" workspace="0in">
+    <title>Connecting to Forms We Already Know</title>
+    <introduction>
+      <p>
+        Use the steps in <xref ref="assemblage-usub-method" text="title"/> with the given choice of
+        <m>u</m>. Write out each step.
+      </p>
+    </introduction>
+    <task xml:id="task-usub-exponential" workspace="1.5in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int 3e^{-4x}\,dx</m> using <m>u=-4x</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-reciprocal" workspace="1.5in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int\frac{2}{5x+2}\,dx</m> using <m>u=5x+2</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-relate" workspace="1.5in">
+      <statement>
+        <p>
+          Previously, you would have multiplied and divided by a constant so that <m>u'</m>
+          appeared in the integrand. Where did that same constant show up in your two substitutions?
+          Which step of the method took care of it for you?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-usub-new-examples" workspace="0in">
+    <title>New Compositions</title>
+    <introduction>
+      <p>
+        The outside function does not have to be an exponential or a reciprocal.
+      </p>
+    </introduction>
+    <task xml:id="task-usub-linear-power" workspace="1.5in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int(3x+2)^4\,dx</m>. Check your answer by differentiating.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-quadratic-power" workspace="1.75in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int x\,(x^2+5)^3\,dx</m>. What happens to the factor of <m>x</m>
+          when you make the substitution?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-tangent" workspace="1.75in">
+      <statement>
+        <p>
+          Find <m>\displaystyle\int\frac{\sin(x)}{\cos(x)}\,dx</m> using <m>u=\cos(x)</m>. Which
+          familiar trigonometric function have you just integrated?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="ex-usub-look-alike" workspace="0in">
+    <title>Revisiting Two Look-Alike Integrals</title>
+    <introduction>
+      <p>
+        We have seen these two integrals before:
+        <md>\int\frac{x}{x^2+1}\,dx \qquad\text{and}\qquad \int\frac{1}{x^2+1}\,dx\text{.}</md>
+        Now look at them through the method of substitution.
+      </p>
+    </introduction>
+    <task xml:id="task-usub-look-alike-numerator-x" workspace="1.5in">
+      <statement>
+        <p>
+          Try the substitution <m>u=x^2+1</m> on <m>\displaystyle\int\frac{x}{x^2+1}\,dx</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-look-alike-numerator-one" workspace="1.5in">
+      <statement>
+        <p>
+          Try the same substitution on <m>\displaystyle\int\frac{1}{x^2+1}\,dx</m>. What is
+          different about the new integral? A classmate suggests moving the leftover factor outside
+          of the integral and continuing. Explain why that is not allowed.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-usub-look-alike-explain" workspace="1.5in">
+      <statement>
+        <p>
+          Why is substitution appropriate for one of these integrals but not the other? How could
+          you have predicted this by comparing each numerator with <m>u'</m>? How do we find the
+          integral where substitution did not work?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>
