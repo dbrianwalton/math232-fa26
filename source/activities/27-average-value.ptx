@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="activity-average-value">
+  <title>Average Value and Density</title>
+
+  <objectives xml:id="obj-average-value">
+    <ul>
+      <li><p>Compute the total mass of a rod made of segments of constant density as a sum of density times length, and recognize that sum as a Riemann sum.</p></li>
+      <li><p>Use the integral <m>\displaystyle\int_0^L D(x)\,dx</m> to find the total mass of a rod with varying density <m>D(x)</m>.</p></li>
+      <li><p>Define the average density of a rod as the constant density that gives the same total mass, and compute it as total mass divided by length.</p></li>
+      <li><p>Compute the average value of any integrable function <m>f</m> on <m>[a,b]</m> as <m>\dfrac{1}{b-a}\displaystyle\int_a^b f(x)\,dx</m>.</p></li>
+      <li><p>State the Mean Value Theorem for Integrals and find the point <m>c</m> it promises for a given function.</p></li>
+    </ul>
+  </objectives>
+
+  <introduction>
+    <p>
+      Integrals measure accumulation, and accumulation does not have to be about motion or
+      population. In this activity the accumulated quantity is the <em>mass</em> of a thin rod,
+      and the rate function is its <em>density</em>, measured in grams per centimeter. Thinking
+      about density will lead us to the idea of an average value of a function.
+    </p>
+  </introduction>
+
+  <exercise xml:id="ex-rod-constant-density" workspace="0in">
+    <title>Mass of a Rod from Its Density</title>
+    <introduction>
+      <p>
+        Consider a thin rod lying along a number line from <m>x=0</m> to <m>x=L</m> (in
+        centimeters). Its <term>linear density</term> is the mass per unit of length, in grams per
+        centimeter.
+      </p>
+    </introduction>
+    <task xml:id="task-rod-constant-mass" workspace="0.75in">
+      <statement>
+        <p>
+          A rod of length <m>12</m> cm has a constant density of <m>3</m> grams per centimeter.
+          What is its total mass? Write a formula for the total mass of a rod of length <m>L</m>
+          with constant density <m>D</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-rod-three-segments" workspace="1.25in">
+      <statement>
+        <p>
+          A different rod of length <m>20</m> cm is made of three segments joined end to end. The
+          first segment is <m>5</m> cm long with constant density <m>2</m> g/cm. The second is
+          <m>8</m> cm long with constant density <m>3</m> g/cm. The third is <m>7</m> cm long with
+          constant density <m>1.5</m> g/cm. Find the total mass.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-rod-n-segments" workspace="1in">
+      <statement>
+        <p>
+          Now suppose a rod is made of <m>n</m> segments labeled <m>k=1,\dots,n</m>. Segment
+          <m>k</m> has length <m>L_k</m> and constant density <m>D_k</m>. Write a formula for the
+          total mass using summation notation.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <p>
+    Now suppose every segment has the same length, so <m>L_k=\Delta x</m>, and suppose the
+    density on segment <m>k</m> is given by a density function <m>D(x)</m> evaluated at a point
+    <m>x_k</m> in that segment. Then the total mass is
+    <md>M = \sum_{k=1}^{n} D(x_k)\,\Delta x\text{,}</md>
+    which we recognize as a Riemann sum for <m>D(x)</m>. As the number of segments <m>n</m> goes
+    to infinity, the Riemann sums approach the definite integral of <m>D(x)</m>.
+  </p>
+
+  <definition xml:id="def-mass-from-density">
+    <title>Total Mass from a Density Function</title>
+    <statement>
+      <p>
+        The total mass of a rod of length <m>L</m> whose density at position <m>x</m> is
+        <m>D(x)</m> grams per centimeter is
+        <md>M = \int_0^L D(x)\,dx\text{.}</md>
+        This is the limit of the Riemann sums
+        <m>\displaystyle\sum_{k=1}^{n} D(x_k)\,\Delta x</m> described above.
+      </p>
+    </statement>
+  </definition>
+
+  <exercise xml:id="ex-rod-varying-density" workspace="0in">
+    <title>A Rod with Varying Density</title>
+    <introduction>
+      <p>
+        A rod of length <m>20</m> cm has density <m>D(x)=4+0.2x</m> grams per centimeter, where
+        <m>x</m> is the distance in centimeters from the left end.
+      </p>
+    </introduction>
+    <task xml:id="task-rod-linear-setup" workspace="0.75in">
+      <statement>
+        <p>
+          Is the rod denser at the left end or the right end? Find <m>D(0)</m> and <m>D(20)</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-rod-linear-mass" workspace="1.5in">
+      <statement>
+        <p>
+          Write the integral that gives the total mass of the rod, and use the Fundamental Theorem
+          of Calculus to evaluate it.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <definition xml:id="def-average-density">
+    <title>Average Density</title>
+    <statement>
+      <p>
+        The <term>average density</term> of a rod is the constant density that would give a rod of
+        the same length the same total mass. Since a rod of length <m>L</m> with constant density
+        <m>\bar{D}</m> has mass <m>\bar{D}\cdot L</m>, the average density must be
+        <md>\bar{D} = \frac{M}{L} = \frac{1}{L}\int_0^L D(x)\,dx\text{.}</md>
+      </p>
+    </statement>
+  </definition>
+
+  <exercise xml:id="ex-average-density" workspace="0in">
+    <title>Computing and Interpreting Average Density</title>
+    <task xml:id="task-avg-density-linear" workspace="1in">
+      <statement>
+        <p>
+          Find the average density of the <m>20</m> cm rod with <m>D(x)=4+0.2x</m>. Compare your
+          answer to <m>D(0)</m> and <m>D(20)</m>. Is it where you expected? At what position
+          <m>x</m> is <m>D(x)</m> equal to the average density?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-avg-density-parabola-mass" workspace="1.5in">
+      <statement>
+        <p>
+          Another rod of length <m>10</m> cm has density <m>D(x)=x(10-x)</m> grams per
+          centimeter. Find the total mass of this rod.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-avg-density-parabola-avg" workspace="1in">
+      <statement>
+        <p>
+          Find the average density of this rod. The largest density on the rod is <m>D(5)=25</m>
+          and the smallest is <m>0</m>. Is your answer reasonable?
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-avg-density-parabola-where" workspace="1.5in">
+      <statement>
+        <p>
+          Is there a position <m>x</m> in the rod where the density equals the average density?
+          If so, find every such position by solving <m>D(x)=\bar{D}</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <p>
+    Density was a physical interpretation of the function <m>D(x)</m>, but nothing in the
+    argument depended on it. The same reasoning works for <em>any</em> function on an interval.
+  </p>
+
+  <definition xml:id="def-average-value">
+    <title>Average Value of a Function</title>
+    <statement>
+      <p>
+        Let <m>f(x)</m> be integrable on <m>[a,b]</m>, meaning that
+        <m>\displaystyle\int_a^b f(x)\,dx</m> is defined. The <term>average value</term> of
+        <m>f</m> on <m>[a,b]</m> is the definite integral divided by the length of the interval:
+        <md>f_{\mathrm{avg}} = \frac{1}{b-a}\int_a^b f(x)\,dx\text{.}</md>
+      </p>
+    </statement>
+  </definition>
+
+  <exercise xml:id="ex-average-value-practice" workspace="0in">
+    <title>Average Value of a Function</title>
+    <task xml:id="task-avg-value-quadratic" workspace="1.5in">
+      <statement>
+        <p>
+          Find the average value of <m>f(x)=x^2-2</m> on <m>[0,2]</m>.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-avg-value-negative" workspace="1.25in">
+      <statement>
+        <p>
+          Your answer to the previous task is negative, even though part of the graph of <m>f</m>
+          lies above the <m>x</m>-axis. Explain how this is possible, using what the definite
+          integral measures. Use the rod interpretation to say what the multiplication
+          <m>f_{\mathrm{avg}}\cdot(b-a)</m> represents.
+        </p>
+      </statement>
+    </task>
+    <task xml:id="task-avg-value-reciprocal" workspace="1.5in">
+      <statement>
+        <p>
+          Find the average value of <m>f(x)=\dfrac{1}{x}</m> on <m>[1,e]</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <theorem xml:id="thm-mean-value-integrals">
+    <title>The Mean Value Theorem for Integrals</title>
+    <statement>
+      <p>
+        If <m>f(x)</m> is continuous on <m>[a,b]</m>, then there exists a value
+        <m>c\in(a,b)</m> such that <m>f(c)</m> exactly equals the average value of <m>f</m> on the
+        interval:
+        <md>f(c) = \frac{1}{b-a}\int_a^b f(x)\,dx\text{.}</md>
+      </p>
+    </statement>
+  </theorem>
+
+  <remark xml:id="rem-mvt-example">
+    <title>The Value <m>c</m> for <m>x^2-2</m></title>
+    <p>
+      For <m>f(x)=x^2-2</m> on <m>[0,2]</m>, the average value is <m>-\dfrac{2}{3}</m>. The theorem
+      promises a value <m>c</m> with
+      <md>c^2-2=-\frac{2}{3}\text{,}</md>
+      so <m>c^2=\dfrac{4}{3}</m> and <m>c=\dfrac{2}{\sqrt{3}}\approx 1.155</m>, taking the
+      positive root. This value lies in <m>(0,2)</m>, as the theorem guarantees. The rod with
+      <m>D(x)=x(10-x)</m> showed the same thing: the density equals the average density at two
+      positions, <m>x=5\pm\dfrac{5}{\sqrt{3}}</m>. The theorem only promises that at least one
+      such value exists.
+    </p>
+  </remark>
+
+  <remark xml:id="rem-mvt-why">
+    <title>Why the Theorem Is True</title>
+    <p>
+      Let <m>f</m> be continuous on <m>[a,b]</m> with minimum value <m>m</m> and maximum value
+      <m>M</m>. Then <m>m(b-a)\le\displaystyle\int_a^b f(x)\,dx\le M(b-a)</m>, and dividing by
+      <m>b-a</m> gives <m>m\le f_{\mathrm{avg}}\le M</m>. A continuous function takes every value
+      between its minimum and maximum, by the Intermediate Value Theorem. So the average value
+      must be a value <m>f(c)</m> for some <m>c</m>.
+    </p>
+  </remark>
+
+  <remark xml:id="rem-mvt-continuity">
+    <title>Why Continuity Is Needed</title>
+    <p>
+      Let <m>f(x)=0</m> for <m>0\le x\lt 1</m> and <m>f(x)=1</m> for <m>1\le x\le 2</m>. This
+      function is integrable on <m>[0,2]</m>, with <m>\displaystyle\int_0^2 f(x)\,dx=1</m>, so its
+      average value is <m>\dfrac{1}{2}</m>. But <m>f</m> only ever takes the values <m>0</m> and
+      <m>1</m>, so no <m>c</m> has <m>f(c)=\dfrac{1}{2}</m>. The jump in the graph lets the function
+      skip over its average value, which is why the theorem requires <m>f</m> to be continuous.
+    </p>
+  </remark>
+</worksheet>
