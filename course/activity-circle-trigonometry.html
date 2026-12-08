@@ -58,14 +58,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
+eBookConfig.runestone_version = '8.4.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -197,6 +197,13 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-12-13.html#subsec-T4" class="internal"><span class="title">T4 Shape of Trigonometric Graphs</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-outcomes-week-14-15.html" class="internal"><span class="title">Week 14 and Week 15</span></a></div>
+<ul id="ptx-toc-group-sec-outcomes-week-14-15" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-14-15.html#subsec-T5" class="internal"><span class="title">T5 Derivatives of Inverse Trigonometric Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-14-15.html#subsec-I5" class="internal"><span class="title">I5 Method of Substitution</span></a></div></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -241,6 +248,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-inverse-trigonometric-functions.html" class="internal"><span class="title">Inverse Trigonometric Functions</span></a></div></li>
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-derivatives-inverse-trigonometric-functions.html" class="internal"><span class="title">Derivatives of Inverse Trigonometric Functions</span></a></div></li>
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-u-substitution.html" class="internal"><span class="title">The Method of Substitution</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-average-value.html" class="internal"><span class="title">Average Value and Density</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter"><div class="toc-title-box"><a href="homework.html" class="internal"><span class="title">Homework</span></a></div></li>
@@ -376,7 +384,7 @@ eBookConfig.enable_chatcodes =  false;
 </article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 1: Unit Triangles Around the Origin"><a tabindex="-1" href="#ex-uc-unit-triangles-in-circle" title="Copy heading and permalink for Worksheet Exercise 1: Unit Triangles Around the Origin" aria-label="Copy heading and permalink for Worksheet Exercise 1: Unit Triangles Around the Origin">🔗</a></div>
 </article>
 <article class="definition definition-like" id="def-uc-trig-functions"><h2 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">88</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Trigonometric Functions of Any Angle.</span>
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">90</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Trigonometric Functions of Any Angle.</span>
 </h2>
 <div class="para logical" id="def-uc-trig-functions-2-1">
 <div class="para">To find the point for an angle <span class="process-math">\(\theta\text{,}\)</span> start at <span class="process-math">\((1,0)\)</span> on the unit circle and move along the circle to cover the angle. If <span class="process-math">\(\theta\gt 0\text{,}\)</span> rotate in the counterclockwise direction. If <span class="process-math">\(\theta\lt 0\text{,}\)</span> rotate in the clockwise direction through <span class="process-math">\(|\theta|\text{.}\)</span> The ray from <span class="process-math">\((0,0)\)</span> through the point reached is the <dfn class="terminology">terminal ray</dfn> of the angle. If the point is <span class="process-math">\((x,y)\text{,}\)</span> then we <em class="emphasis">define</em>
@@ -396,10 +404,10 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para">whenever the denominator is not zero.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-uc-trig-functions-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 88: Trigonometric Functions of Any Angle"><a tabindex="-1" href="#def-uc-trig-functions" title="Copy heading and permalink for Definition 88: Trigonometric Functions of Any Angle" aria-label="Copy heading and permalink for Definition 88: Trigonometric Functions of Any Angle">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 90: Trigonometric Functions of Any Angle"><a tabindex="-1" href="#def-uc-trig-functions" title="Copy heading and permalink for Definition 90: Trigonometric Functions of Any Angle" aria-label="Copy heading and permalink for Definition 90: Trigonometric Functions of Any Angle">🔗</a></div>
 </article>
 <article class="remark remark-like" id="rem-uc-agrees-with-triangles"><h2 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">89</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reversing Our Observation.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">91</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reversing Our Observation.</span>
 </h2>
 <div class="para logical" id="rem-uc-agrees-with-triangles-2">
 <div class="para">For an acute angle, this definition agrees with the right triangle ratios, because we just saw that the point is <span class="process-math">\((\cos(\theta),\sin(\theta))\)</span> when <span class="process-math">\(\theta\)</span> is acute. The difference is the direction of the logic. Before, the triangle defined the coordinates. Now the coordinates define sine and cosine, and they do so for angles of any size or sign. Every point on the unit circle satisfies <span class="process-math">\(x^2+y^2=1\text{,}\)</span> so</div>
@@ -412,7 +420,7 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rem-uc-agrees-with-triangles-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 89: Reversing Our Observation"><a tabindex="-1" href="#rem-uc-agrees-with-triangles" title="Copy heading and permalink for Remark 89: Reversing Our Observation" aria-label="Copy heading and permalink for Remark 89: Reversing Our Observation">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 91: Reversing Our Observation"><a tabindex="-1" href="#rem-uc-agrees-with-triangles" title="Copy heading and permalink for Remark 91: Reversing Our Observation" aria-label="Copy heading and permalink for Remark 91: Reversing Our Observation">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-uc-quadrant-signs"><h2 class="heading">
 <span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Signs in the Four Quadrants.</span>
@@ -465,7 +473,7 @@ eBookConfig.enable_chatcodes =  false;
 <span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Reference Triangles at Work.</span>
 </h2>
 <article class="task exercise-like" id="task-uc-150-other-four"><h3 class="heading"><span class="codenumber">(a)</span></h3>
-<div class="para" id="task-uc-150-other-four-1-1">Use <a href="activity-circle-trigonometry.html#def-uc-trig-functions" class="xref" data-knowl="./knowl/xref/def-uc-trig-functions.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 88: Trigonometric Functions of Any Angle">Definition 88</a> and the coordinates found in <a href="activity-circle-trigonometry.html#assemblage-uc-example-150" class="xref" data-knowl="./knowl/xref/assemblage-uc-example-150.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Example: The Angle 150 Degrees">Example: The Angle 150 Degrees</a> to find the other four trigonometric function values at <span class="process-math">\(150^\circ\text{:}\)</span> <span class="process-math">\(\tan(150^\circ)\text{,}\)</span> <span class="process-math">\(\sec(150^\circ)\text{,}\)</span> <span class="process-math">\(\cot(150^\circ)\text{,}\)</span> and <span class="process-math">\(\csc(150^\circ)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-150-other-four-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="task-uc-150-other-four-1-1">Use <a href="activity-circle-trigonometry.html#def-uc-trig-functions" class="xref" data-knowl="./knowl/xref/def-uc-trig-functions.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 90: Trigonometric Functions of Any Angle">Definition 90</a> and the coordinates found in <a href="activity-circle-trigonometry.html#assemblage-uc-example-150" class="xref" data-knowl="./knowl/xref/assemblage-uc-example-150.html" data-reveal-label="Reveal" data-close-label="Close" title="Assemblage: Example: The Angle 150 Degrees">Example: The Angle 150 Degrees</a> to find the other four trigonometric function values at <span class="process-math">\(150^\circ\text{:}\)</span> <span class="process-math">\(\tan(150^\circ)\text{,}\)</span> <span class="process-math">\(\sec(150^\circ)\text{,}\)</span> <span class="process-math">\(\cot(150^\circ)\text{,}\)</span> and <span class="process-math">\(\csc(150^\circ)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-150-other-four-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="workspace" data-space="1.5in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 3.a"><a tabindex="-1" href="#task-uc-150-other-four" title="Copy heading and permalink for Task 3.a" aria-label="Copy heading and permalink for Task 3.a">🔗</a></div>
@@ -504,11 +512,11 @@ eBookConfig.enable_chatcodes =  false;
 </article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 4: When Only One Coordinate Is Known"><a tabindex="-1" href="#ex-uc-one-coordinate-known" title="Copy heading and permalink for Worksheet Exercise 4: When Only One Coordinate Is Known" aria-label="Copy heading and permalink for Worksheet Exercise 4: When Only One Coordinate Is Known">🔗</a></div>
 </article>
 <article class="remark remark-like" id="rem-uc-not-a-list"><h2 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">90</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">What “Using the Unit Circle” Means.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">92</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">What “Using the Unit Circle” Means.</span>
 </h2>
 <div class="para" id="rem-uc-not-a-list-2">When we say we are using the unit circle, we are <em class="emphasis">not</em> consulting a memorized list of points built from <span class="process-math">\(30^\circ\text{,}\)</span> <span class="process-math">\(45^\circ\text{,}\)</span> and <span class="process-math">\(60^\circ\)</span> reference triangles. We are using three ideas together: the equation <span class="process-math">\(x^2+y^2=1\)</span> for points on the circle, the definitions <span class="process-math">\(\cos(\theta)=x\)</span> and <span class="process-math">\(\sin(\theta)=y\text{,}\)</span> and the signs of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> determined by the quadrant of the terminal ray. The special triangles are the cases where the side lengths happen to be especially simple.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rem-uc-not-a-list-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description='Remark 90: What "Using the Unit Circle" Means'><a tabindex="-1" href="#rem-uc-not-a-list" title='Copy heading and permalink for Remark 90: What "Using the Unit Circle" Means' aria-label='Copy heading and permalink for Remark 90: What "Using the Unit Circle" Means'>🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description='Remark 92: What "Using the Unit Circle" Means'><a tabindex="-1" href="#rem-uc-not-a-list" title='Copy heading and permalink for Remark 92: What "Using the Unit Circle" Means' aria-label='Copy heading and permalink for Remark 92: What "Using the Unit Circle" Means'>🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-uc-multiples-of-90"><h2 class="heading">
 <span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Multiples of 90 Degrees.</span>
@@ -524,7 +532,7 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.a"><a tabindex="-1" href="#task-uc-axis-table" title="Copy heading and permalink for Task 5.a" aria-label="Copy heading and permalink for Task 5.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="task-uc-axis-undefined"><h3 class="heading"><span class="codenumber">(b)</span></h3>
-<div class="para" id="task-uc-axis-undefined-1-1">Using <a href="activity-circle-trigonometry.html#def-uc-trig-functions" class="xref" data-knowl="./knowl/xref/def-uc-trig-functions.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 88: Trigonometric Functions of Any Angle">Definition 88</a>, explain why <span class="process-math">\(\tan(90^\circ)\)</span> is undefined. Which of the six trigonometric functions are undefined at <span class="process-math">\(0^\circ\text{?}\)</span> At <span class="process-math">\(90^\circ\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-axis-undefined-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="task-uc-axis-undefined-1-1">Using <a href="activity-circle-trigonometry.html#def-uc-trig-functions" class="xref" data-knowl="./knowl/xref/def-uc-trig-functions.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 90: Trigonometric Functions of Any Angle">Definition 90</a>, explain why <span class="process-math">\(\tan(90^\circ)\)</span> is undefined. Which of the six trigonometric functions are undefined at <span class="process-math">\(0^\circ\text{?}\)</span> At <span class="process-math">\(90^\circ\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-axis-undefined-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="workspace" data-space="1.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 5.b"><a tabindex="-1" href="#task-uc-axis-undefined" title="Copy heading and permalink for Task 5.b" aria-label="Copy heading and permalink for Task 5.b">🔗</a></div>
@@ -546,7 +554,7 @@ eBookConfig.enable_chatcodes =  false;
 </article><div class="autopermalink" aria-hidden="true" data-description="Worksheet Exercise 6: Opposite Angles"><a tabindex="-1" href="#ex-uc-opposite-angles" title="Copy heading and permalink for Worksheet Exercise 6: Opposite Angles" aria-label="Copy heading and permalink for Worksheet Exercise 6: Opposite Angles">🔗</a></div>
 </article>
 <article class="theorem theorem-like" id="thm-uc-odd-even"><h2 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">91</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sine Is Odd and Cosine Is Even.</span>
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">93</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Sine Is Odd and Cosine Is Even.</span>
 </h2>
 <div class="para logical" id="thm-uc-odd-even-2-1">
 <div class="para">For every angle <span class="process-math">\(\theta\text{,}\)</span>
@@ -560,13 +568,13 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para">That is, <span class="process-math">\(\sin\)</span> is an odd function and <span class="process-math">\(\cos\)</span> is an even function.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-uc-odd-even-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 91: Sine Is Odd and Cosine Is Even"><a tabindex="-1" href="#thm-uc-odd-even" title="Copy heading and permalink for Theorem 91: Sine Is Odd and Cosine Is Even" aria-label="Copy heading and permalink for Theorem 91: Sine Is Odd and Cosine Is Even">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 93: Sine Is Odd and Cosine Is Even"><a tabindex="-1" href="#thm-uc-odd-even" title="Copy heading and permalink for Theorem 93: Sine Is Odd and Cosine Is Even" aria-label="Copy heading and permalink for Theorem 93: Sine Is Odd and Cosine Is Even">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-uc-using-symmetry"><h2 class="heading">
 <span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using Odd and Even.</span>
 </h2>
 <article class="task exercise-like" id="task-uc-negative-150"><h3 class="heading"><span class="codenumber">(a)</span></h3>
-<div class="para" id="task-uc-negative-150-1-1">Use <a href="activity-circle-trigonometry.html#thm-uc-odd-even" class="xref" data-knowl="./knowl/xref/thm-uc-odd-even.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 91: Sine Is Odd and Cosine Is Even">Theorem 91</a> and the values at <span class="process-math">\(150^\circ\)</span> to find <span class="process-math">\(\sin(-150^\circ)\)</span> and <span class="process-math">\(\cos(-150^\circ)\text{.}\)</span> In which quadrant is the terminal ray for <span class="process-math">\(-150^\circ\text{,}\)</span> and do the signs agree with your answer?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-negative-150-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="task-uc-negative-150-1-1">Use <a href="activity-circle-trigonometry.html#thm-uc-odd-even" class="xref" data-knowl="./knowl/xref/thm-uc-odd-even.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 93: Sine Is Odd and Cosine Is Even">Theorem 93</a> and the values at <span class="process-math">\(150^\circ\)</span> to find <span class="process-math">\(\sin(-150^\circ)\)</span> and <span class="process-math">\(\cos(-150^\circ)\text{.}\)</span> In which quadrant is the terminal ray for <span class="process-math">\(-150^\circ\text{,}\)</span> and do the signs agree with your answer?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#task-uc-negative-150-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="workspace" data-space="1.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#task-uc-negative-150" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>

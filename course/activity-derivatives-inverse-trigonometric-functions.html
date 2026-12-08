@@ -58,14 +58,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.4';
+eBookConfig.runestone_version = '8.4.5';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -197,6 +197,13 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-12-13.html#subsec-T4" class="internal"><span class="title">T4 Shape of Trigonometric Graphs</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-outcomes-week-14-15.html" class="internal"><span class="title">Week 14 and Week 15</span></a></div>
+<ul id="ptx-toc-group-sec-outcomes-week-14-15" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-14-15.html#subsec-T5" class="internal"><span class="title">T5 Derivatives of Inverse Trigonometric Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-outcomes-week-14-15.html#subsec-I5" class="internal"><span class="title">I5 Method of Substitution</span></a></div></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -241,6 +248,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-inverse-trigonometric-functions.html" class="internal"><span class="title">Inverse Trigonometric Functions</span></a></div></li>
 <li class="toc-item toc-worksheet active"><div class="toc-title-box"><a href="activity-derivatives-inverse-trigonometric-functions.html" class="internal"><span class="title">Derivatives of Inverse Trigonometric Functions</span></a></div></li>
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-u-substitution.html" class="internal"><span class="title">The Method of Substitution</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="activity-average-value.html" class="internal"><span class="title">Average Value and Density</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter"><div class="toc-title-box"><a href="homework.html" class="internal"><span class="title">Homework</span></a></div></li>
@@ -467,7 +475,7 @@ y'=\frac{1}{f'(y)}\text{.}
 <div class="autopermalink" aria-hidden="true" data-description="Assemblage: Derivatives of the Inverse Trigonometric Functions"><a tabindex="-1" href="#assemblage-idt-derivative-rules" title="Copy heading and permalink for Assemblage: Derivatives of the Inverse Trigonometric Functions" aria-label="Copy heading and permalink for Assemblage: Derivatives of the Inverse Trigonometric Functions">🔗</a></div>
 </article>
 <article class="remark remark-like" id="rem-idt-antiderivative-rules"><h2 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">100</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Every Derivative Rule Is an Antiderivative Rule.</span>
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">102</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Every Derivative Rule Is an Antiderivative Rule.</span>
 </h2>
 <div class="para logical" id="rem-idt-antiderivative-rules-2">
 <div class="para">Each derivative rule that we learn is also an antiderivative rule, read in the other direction. The three rules above give three new indefinite integrals, valid on any interval where the integrand is defined:</div>
@@ -481,7 +489,7 @@ y'=\frac{1}{f'(y)}\text{.}
 <div class="para">Recognizing these three integrands, which look nothing like trigonometric functions, is one of the main reasons to know these derivatives.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rem-idt-antiderivative-rules-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 100: Every Derivative Rule Is an Antiderivative Rule"><a tabindex="-1" href="#rem-idt-antiderivative-rules" title="Copy heading and permalink for Remark 100: Every Derivative Rule Is an Antiderivative Rule" aria-label="Copy heading and permalink for Remark 100: Every Derivative Rule Is an Antiderivative Rule">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 102: Every Derivative Rule Is an Antiderivative Rule"><a tabindex="-1" href="#rem-idt-antiderivative-rules" title="Copy heading and permalink for Remark 102: Every Derivative Rule Is an Antiderivative Rule" aria-label="Copy heading and permalink for Remark 102: Every Derivative Rule Is an Antiderivative Rule">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ex-idt-practice-chain"><h2 class="heading">
 <span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Practice with the Chain Rule.</span>
@@ -523,7 +531,7 @@ y'=\frac{1}{f'(y)}\text{.}
 <span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Practice with Inverse Trigonometric Integrals.</span>
 </h2>
 <div class="introduction" id="ex-idt-practice-integrals-2">
-<div class="para" id="ex-idt-practice-integrals-2-1">Use the indefinite integrals in <a href="activity-derivatives-inverse-trigonometric-functions.html#rem-idt-antiderivative-rules" class="xref" data-knowl="./knowl/xref/rem-idt-antiderivative-rules.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 100: Every Derivative Rule Is an Antiderivative Rule">Every Derivative Rule Is an Antiderivative Rule</a> to evaluate each integral. A constant factor can be moved outside of an integral, just as it can be moved outside of a derivative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-idt-practice-integrals-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-idt-practice-integrals-2-1">Use the indefinite integrals in <a href="activity-derivatives-inverse-trigonometric-functions.html#rem-idt-antiderivative-rules" class="xref" data-knowl="./knowl/xref/rem-idt-antiderivative-rules.html" data-reveal-label="Reveal" data-close-label="Close" title="Remark 102: Every Derivative Rule Is an Antiderivative Rule">Every Derivative Rule Is an Antiderivative Rule</a> to evaluate each integral. A constant factor can be moved outside of an integral, just as it can be moved outside of a derivative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-idt-practice-integrals-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="task-idt-int-arctan-five"><h3 class="heading"><span class="codenumber">(a)</span></h3>
