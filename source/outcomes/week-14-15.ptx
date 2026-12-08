@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-outcomes-week-14-15">
+  <title>Week 14 and Week 15</title>
+
+  <introduction>
+    <p>
+      These weeks focus on inverse trigonometric functions and a new method of integration.
+      We differentiate functions involving inverse sine, inverse tangent, and inverse secant,
+      and use the method of substitution to find antiderivatives of integrands that come from
+      the chain rule.
+    </p>
+  </introduction>
+
+  <subsection xml:id="subsec-T5">
+    <title>T5 Derivatives of Inverse Trigonometric Functions</title>
+
+    <assemblage xml:id="assemblage-T5">
+      <title>T5</title>
+      <p>
+        I can use derivative rules, including the chain rule, to compute the derivative of
+        functions involving the inverse sine, inverse tangent, and inverse secant functions.
+      </p>
+    </assemblage>
+
+    <p>
+      The derivative rules for these inverse trigonometric functions are
+    </p>
+    <md>
+      <mrow>\frac{d}{dx}[\arcsin(x)] \amp = \frac{1}{\sqrt{1-x^2}}</mrow>
+      <mrow>\frac{d}{dx}[\arctan(x)] \amp = \frac{1}{1+x^2}</mrow>
+      <mrow>\frac{d}{dx}[\operatorname{arcsec}(x)] \amp = \frac{1}{\lvert x\rvert\sqrt{x^2-1}}</mrow>
+    </md>
+    <p>
+      These rules are combined with the product rule, the quotient rule, and the chain rule.
+    </p>
+
+    <exercise label="T5_Inverse_Trig_Derivatives">
+      <statement>
+        <p>
+          Find <m>\displaystyle \frac{d}{dx}\left[x^2\arctan(3x)+\arcsin\left(e^{-x}\right)\right]</m>.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          The first term needs the product rule with the chain rule for <m>\arctan(3x)</m>.
+          The second term needs the chain rule with the derivative of inverse sine.
+        </p>
+        <md>
+          <mrow>\frac{d}{dx}\left[x^2\arctan(3x)+\arcsin\left(e^{-x}\right)\right] \amp = 2x\arctan(3x) + x^2\cdot\frac{3}{1+(3x)^2} + \frac{-e^{-x}}{\sqrt{1-\left(e^{-x}\right)^2}}</mrow>
+          <mrow>\amp = 2x\arctan(3x) + \frac{3x^2}{1+9x^2} - \frac{e^{-x}}{\sqrt{1-e^{-2x}}}</mrow>
+        </md>
+      </solution>
+    </exercise>
+  </subsection>
+
+  <subsection xml:id="subsec-I5">
+    <title>I5 Method of Substitution</title>
+
+    <assemblage xml:id="assemblage-I5">
+      <title>I5</title>
+      <p>
+        I can use the method of substitution to evaluate indefinite integrals by choosing
+        an appropriate expression <m>u</m>, rewriting the integral entirely in terms of
+        <m>u</m> and <m>du</m>, finding the antiderivative, and writing the result in terms
+        of the original variable.
+      </p>
+    </assemblage>
+
+    <p>
+      Choose <m>u</m> to be the inside function of a composition, compute <m>u'</m>,
+      and replace <m>dx</m> with <m>\dfrac{du}{u'}</m>.
+      The substitution is successful only if no <m>x</m> remains in the new integral.
+    </p>
+
+    <exercise label="I5_Method_Of_Substitution">
+      <statement>
+        <p>
+          Use the method of substitution to find
+          <m>\displaystyle \int x^2\cos\left(x^3+1\right) \, dx</m>.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          The inside function of the composition is <m>u=x^3+1</m>, so
+          <m>\dfrac{du}{dx}=3x^2</m> and <m>dx=\dfrac{du}{3x^2}</m>.
+          After substituting, the factors of <m>x^2</m> cancel and only <m>u</m> and
+          <m>du</m> remain.
+        </p>
+        <md>
+          <mrow>\int x^2\cos\left(x^3+1\right) \, dx \amp = \int x^2\cos(u) \, \frac{du}{3x^2}</mrow>
+          <mrow>\amp = \int \frac{1}{3}\cos(u) \, du</mrow>
+          <mrow>\amp = \frac{1}{3}\sin(u) + C</mrow>
+          <mrow>\amp = \frac{1}{3}\sin\left(x^3+1\right) + C</mrow>
+        </md>
+      </solution>
+    </exercise>
+  </subsection>
+
+</section>
